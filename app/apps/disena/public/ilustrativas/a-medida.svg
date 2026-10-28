@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="t">
+  <title id="t">Ilustración: boceto a mano de una casa diseñada a medida (imagen ilustrativa)</title>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F1E6"/>
+      <stop offset="1" stop-color="#EDE4D4"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V40" fill="none" stroke="#D9CDB9" stroke-width="1"/>
+    </pattern>
+    <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="4"/>
+      <feDisplacementMap in="SourceGraphic" scale="38"/>
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <filter id="pencil">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="1" seed="2" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="9"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.08"/></feComponentTransfer>
+    </filter>
+    <filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="#E3D8C5"/>
+  <!-- hoja -->
+  <rect x="90" y="70" width="1020" height="760" fill="#5E5040" opacity="0.18" filter="url(#shadow)" transform="translate(8 10)"/>
+  <rect x="90" y="70" width="1020" height="760" fill="url(#paper)"/>
+  <rect x="90" y="70" width="1020" height="760" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- aguadas bronce -->
+  <g filter="url(#wash)">
+    <path d="M300 300 C 420 230 640 250 760 300 C 860 340 880 520 760 560 C 600 610 380 600 300 540 C 230 480 220 350 300 300 Z" fill="#C9A47A" opacity="0.34"/>
+    <path d="M640 520 C 760 500 900 520 930 580 C 950 630 820 660 700 650 C 600 640 560 560 640 520 Z" fill="#9FA88E" opacity="0.30"/>
+  </g>
+
+  <!-- boceto de casa (trazo a lápiz) -->
+  <g fill="none" stroke="#3E3A35" stroke-linecap="round" stroke-linejoin="round" filter="url(#pencil)">
+    <!-- volumen principal con techo a un agua -->
+    <path d="M300 560 L 300 360 L 640 300 L 640 560" stroke-width="3"/>
+    <path d="M286 364 L 300 360 L 652 296" stroke-width="2.2"/>
+    <path d="M296 562 L 900 562" stroke-width="3"/>
+    <!-- volumen bajo -->
+    <path d="M640 420 L 880 420 L 880 562" stroke-width="3"/>
+    <path d="M630 414 L 894 414" stroke-width="2"/>
+    <!-- aberturas -->
+    <path d="M360 420 L 460 404 L 460 500 L 360 500 Z" stroke-width="2.2"/>
+    <path d="M410 412 L 410 500" stroke-width="1.4"/>
+    <path d="M520 392 L 600 380 L 600 562" stroke-width="2.2"/>
+    <path d="M520 392 L 520 562" stroke-width="2.2"/>
+    <path d="M680 450 L 850 450 L 850 540 L 680 540 Z" stroke-width="2.2"/>
+    <path d="M765 450 L 765 540" stroke-width="1.4"/>
+    <!-- sombreado -->
+    <path d="M644 424 l 40 136 M664 424 l 40 136 M684 424 l 40 136 M704 424 l 30 106" stroke-width="1" opacity="0.5"/>
+    <path d="M308 368 l 28 190 M324 366 l 28 192 M340 362 l 28 196" stroke-width="1" opacity="0.35"/>
+    <!-- trazos de sobrepaso -->
+    <path d="M270 562 L 300 562 M 900 562 L 940 562" stroke-width="1.4" opacity="0.6"/>
+    <path d="M640 300 L 652 278" stroke-width="1.2" opacity="0.5"/>
+    <!-- árbol -->
+    <path d="M980 560 L 980 470" stroke-width="2"/>
+    <path d="M980 480 C 930 470 930 400 970 390 C 980 350 1030 360 1030 400 C 1060 420 1040 480 980 480" stroke-width="1.8"/>
+    <!-- figura humana a escala -->
+    <circle cx="930" cy="508" r="7" stroke-width="1.6"/>
+    <path d="M930 515 L 930 540 M930 540 L 922 562 M930 540 L 938 562 M930 522 L 920 534 M930 522 L 940 534" stroke-width="1.6"/>
+    <!-- suelo -->
+    <path d="M200 600 C 400 594 700 598 1000 592" stroke-width="1.2" opacity="0.55"/>
+  </g>
+
+  <!-- notas a mano (líneas, sin texto) -->
+  <g stroke="#7A6E60" stroke-width="2" stroke-linecap="round" opacity="0.65">
+    <path d="M160 160 h 120 M160 182 h 86 M160 204 h 104"/>
+    <path d="M880 170 h 130 M880 192 h 92"/>
+    <path d="M840 200 C 760 230 700 260 660 296" fill="none" stroke-dasharray="4 7"/>
+  </g>
+  <!-- cota -->
+  <g stroke="#A27A4F" stroke-width="1.8" fill="none">
+    <path d="M300 640 H 880"/><path d="M300 630 V 650 M880 630 V 650"/>
+    <path d="M520 632 h 140" stroke-width="2.4" opacity="0.6"/>
+  </g>
+  <!-- brújula -->
+  <g transform="translate(1010 720)" fill="none" stroke="#A27A4F" stroke-width="1.8">
+    <circle r="36"/><path d="M0 -30 L 9 8 L 0 2 L -9 8 Z" fill="#A27A4F" fill-opacity="0.5"/>
+  </g>
+  <!-- lápiz -->
+  <g transform="translate(250 760) rotate(-18)">
+    <rect width="380" height="22" rx="3" fill="#2F2E2C"/>
+    <rect x="380" width="34" height="22" fill="#D8C19C"/>
+    <path d="M414 0 L 446 11 L 414 22 Z" fill="#D8C19C"/>
+    <path d="M436 7.5 L 446 11 L 436 14.5 Z" fill="#2F2E2C"/>
+    <rect x="-26" width="26" height="22" rx="3" fill="#A27A4F"/>
+  </g>
+
+  <rect width="1200" height="900" fill="transparent" filter="url(#grain)"/>
+</svg>

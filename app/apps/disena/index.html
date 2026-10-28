@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F5F0E6">
+  <meta name="description" content="TRAZOFINO Studio — Diseñá tu hogar. Prototipo de la pantalla de bienvenida.">
+  <title>TRAZOFINO Studio — Diseñá tu hogar (prototipo)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232C2B29'/%3E%3Cpath d='M8 23 24 9' stroke='%23F5F0E6' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpath d='M8 23h16' stroke='%23A27A4F' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <script type="module" src="./src/main.ts"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <p class="wordmark" aria-label="TRAZOFINO Studio">
+        <span class="wordmark__brand">TRAZOFINO</span>
+        <span class="wordmark__rule" aria-hidden="true"></span>
+        <span class="wordmark__product">STUDIO</span>
+      </p>
+      <p class="prototype-badge">Prototipo · Fase 1</p>
+    </div>
+  </header>
+
+  <main id="contenido" class="page" tabindex="-1">
+    <section class="intro" aria-labelledby="intro-title">
+      <p class="eyebrow reveal">Diseñá tu hogar</p>
+      <h1 id="intro-title" class="intro__title reveal">Cada hogar comienza con una idea.</h1>
+      <p class="intro__subtitle reveal">Elegí cómo querés empezar tu proyecto.</p>
+    </section>
+
+    <section class="paths" aria-label="Formas de empezar tu proyecto">
+      <article class="card card--feature reveal" aria-labelledby="op1-title">
+        <figure class="card__media">
+          <img src="./ilustrativas/modulares.svg" width="1200" height="900"
+               alt="Ilustración de una vivienda modular de líneas rectas con deck de madera al atardecer.">
+          <figcaption class="card__credit">Imagen ilustrativa</figcaption>
+        </figure>
+        <div class="card__body">
+          <p class="card__index" aria-hidden="true">01</p>
+          <h2 id="op1-title" class="card__title">Viviendas modulares</h2>
+          <p class="card__text">Explorá y personalizá los módulos S y M.</p>
+          <div class="card__footer">
+            <button class="card__action" type="button" aria-expanded="false" aria-controls="op1-estado"
+                    aria-describedby="op1-title">
+              <span>Explorar modelos</span><span class="card__arrow" aria-hidden="true"></span>
+            </button>
+            <span class="status-pill">En preparación</span>
+          </div>
+          <p id="op1-estado" class="card__notice" role="status" hidden>
+            Esta sección todavía no está disponible en el prototipo. Aquí vas a poder explorar los módulos S y M.
+          </p>
+        </div>
+      </article>
+
+      <article class="card card--feature reveal" aria-labelledby="op2-title">
+        <figure class="card__media">
+          <img src="./ilustrativas/a-medida.svg" width="1200" height="900"
+               alt="Ilustración de un boceto a mano de una casa diseñada a medida, con aguadas en tonos cálidos.">
+          <figcaption class="card__credit">Imagen ilustrativa</figcaption>
+        </figure>
+        <div class="card__body">
+          <p class="card__index" aria-hidden="true">02</p>
+          <h2 id="op2-title" class="card__title">Viviendas a medida</h2>
+          <p class="card__text">Empezá a imaginar una casa diseñada para vos.</p>
+          <div class="card__footer">
+            <button class="card__action" type="button" aria-expanded="false" aria-controls="op2-estado"
+                    aria-describedby="op2-title">
+              <span>Empezar proyecto</span><span class="card__arrow" aria-hidden="true"></span>
+            </button>
+            <span class="status-pill">En preparación</span>
+          </div>
+          <p id="op2-estado" class="card__notice" role="status" hidden>
+            Esta sección todavía no está disponible en el prototipo. Aquí vas a poder empezar tu proyecto a medida.
+          </p>
+        </div>
+      </article>
+
+      <article class="card card--wide reveal" aria-labelledby="op3-title">
+        <figure class="card__media">
+          <img src="./ilustrativas/servicios.svg" width="1200" height="800"
+               alt="Ilustración de planos de arquitectura, documentación y un sello sobre una mesa de trabajo.">
+          <figcaption class="card__credit">Imagen ilustrativa</figcaption>
+        </figure>
+        <div class="card__body">
+          <p class="card__index" aria-hidden="true">03</p>
+          <h2 id="op3-title" class="card__title">Servicios de arquitectura</h2>
+          <p class="card__text">Planos, documentación, permisos y gestiones.</p>
+          <div class="card__footer">
+            <button class="card__action" type="button" aria-expanded="false" aria-controls="op3-estado"
+                    aria-describedby="op3-title">
+              <span>Conocer servicios</span><span class="card__arrow" aria-hidden="true"></span>
+            </button>
+            <span class="status-pill">En preparación</span>
+          </div>
+          <p id="op3-estado" class="card__notice" role="status" hidden>
+            Esta sección todavía no está disponible en el prototipo. Aquí vas a conocer los servicios profesionales de TRAZOFINO.
+          </p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>TRAZOFINO ARQUITECTURA</p>
+    <p class="site-footer__note">Prototipo de diseño en desarrollo. Las imágenes son ilustrativas y se reemplazarán por fotografías de obras de TRAZOFINO.</p>
+  </footer>
+</body>
+</html>

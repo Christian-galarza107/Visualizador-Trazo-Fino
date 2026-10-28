@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="t">
+  <title id="t">Ilustración: planos de arquitectura y documentación sobre la mesa de trabajo (imagen ilustrativa)</title>
+  <defs>
+    <linearGradient id="table" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E6DCCB"/>
+      <stop offset="1" stop-color="#D6C8B1"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="5"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.08"/></feComponentTransfer>
+    </filter>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FBF8F2"/><line x1="0" y1="0" x2="0" y2="8" stroke="#BFB3A1" stroke-width="1.4"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#table)"/>
+
+  <!-- carpeta / documentos apilados -->
+  <g transform="translate(760 120) rotate(7)">
+    <rect width="360" height="480" fill="#4A3F33" opacity="0.25" filter="url(#shadow)" transform="translate(10 12)"/>
+    <rect width="360" height="480" fill="#C6B497"/>
+    <rect x="14" y="-12" width="340" height="470" fill="#F4EFE6"/>
+    <rect x="26" y="-22" width="330" height="466" fill="#FBF8F2"/>
+    <g stroke="#9A9083" stroke-width="3" stroke-linecap="round">
+      <path d="M60 30 h 200 M60 60 h 240 M60 90 h 180"/>
+      <path d="M60 150 h 250 M60 175 h 230 M60 200 h 250 M60 225 h 190"/>
+      <path d="M60 280 h 250 M60 305 h 210 M60 330 h 240"/>
+    </g>
+    <!-- sello -->
+    <g transform="translate(250 390)" fill="none" stroke="#A27A4F" stroke-width="3" opacity="0.85">
+      <circle r="38"/><circle r="29" stroke-width="1.6"/>
+      <path d="M-14 0 l 10 10 l 20 -22" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- plano principal -->
+  <g transform="translate(70 70) rotate(-3)">
+    <rect width="700" height="560" fill="#4A3F33" opacity="0.22" filter="url(#shadow)" transform="translate(10 14)"/>
+    <rect width="700" height="560" fill="#FBF8F2"/>
+    <rect x="22" y="22" width="656" height="516" fill="none" stroke="#2F2E2C" stroke-width="2"/>
+    <!-- planta -->
+    <g transform="translate(80 90)" fill="none" stroke="#2F2E2C" stroke-linejoin="miter">
+      <path d="M0 0 H 400 V 260 H 0 Z" stroke-width="10"/>
+      <path d="M150 0 V 110 M150 160 V 260" stroke-width="6"/>
+      <path d="M150 140 H 260 M300 140 H 400" stroke-width="6"/>
+      <path d="M260 140 V 260" stroke-width="6"/>
+      <!-- puertas (barridos) -->
+      <path d="M150 110 A 50 50 0 0 1 200 160" stroke-width="1.6"/>
+      <path d="M260 140 A 40 40 0 0 0 300 180" stroke-width="1.6"/>
+      <!-- ventanas -->
+      <path d="M40 -5 H 110 M40 5 H 110" stroke="#A27A4F" stroke-width="3"/>
+      <path d="M220 255 H 360 M220 265 H 360" stroke="#A27A4F" stroke-width="3"/>
+      <path d="M395 40 V 110 M405 40 V 110" stroke="#A27A4F" stroke-width="3"/>
+      <!-- muebles esquemáticos -->
+      <rect x="30" y="40" width="80" height="110" stroke-width="1.6"/>
+      <rect x="30" y="40" width="80" height="26" stroke-width="1.2"/>
+      <rect x="290" y="30" width="90" height="36" stroke-width="1.6"/>
+      <circle cx="330" cy="100" r="20" stroke-width="1.6"/>
+      <rect x="276" y="176" width="22" height="34" rx="8" stroke-width="1.4"/>
+      <rect x="320" y="180" width="64" height="64" fill="url(#hatch)" stroke-width="1.4"/>
+    </g>
+    <!-- cotas -->
+    <g stroke="#6F675D" stroke-width="1.4" fill="none">
+      <path d="M80 400 H 480 M80 392 V 408 M480 392 V 408 M230 392 V 408"/>
+      <path d="M520 90 V 350 M512 90 H 528 M512 350 H 528"/>
+    </g>
+    <!-- rótulo -->
+    <g transform="translate(470 440)">
+      <rect width="190" height="80" fill="none" stroke="#2F2E2C" stroke-width="1.8"/>
+      <path d="M0 30 H 190 M110 30 V 80" stroke="#2F2E2C" stroke-width="1.2"/>
+      <path d="M14 16 h 90 M124 50 h 50 M124 64 h 36 M14 52 h 80 M14 66 h 60" stroke="#9A9083" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <!-- norte -->
+    <g transform="translate(600 110)" fill="none" stroke="#2F2E2C" stroke-width="1.6">
+      <circle r="24"/><path d="M0 -20 L 7 6 L 0 1 L -7 6 Z" fill="#2F2E2C"/>
+    </g>
+  </g>
+
+  <!-- regla y escuadra -->
+  <g transform="translate(140 690) rotate(-6)">
+    <rect width="560" height="40" fill="#4A3F33" opacity="0.2" filter="url(#shadow)" transform="translate(6 8)"/>
+    <rect width="560" height="40" fill="#EFE3CC"/>
+    <g stroke="#7E6C55" stroke-width="1.6">
+      <path d="M20 0 v 16 M40 0 v 10 M60 0 v 10 M80 0 v 10 M100 0 v 16 M120 0 v 10 M140 0 v 10 M160 0 v 10 M180 0 v 16 M200 0 v 10 M220 0 v 10 M240 0 v 10 M260 0 v 16 M280 0 v 10 M300 0 v 10 M320 0 v 10 M340 0 v 16 M360 0 v 10 M380 0 v 10 M400 0 v 10 M420 0 v 16 M440 0 v 10 M460 0 v 10 M480 0 v 10 M500 0 v 16 M520 0 v 10 M540 0 v 10"/>
+    </g>
+  </g>
+  <g transform="translate(880 560) rotate(14)">
+    <path d="M0 0 L 230 0 L 0 170 Z" fill="#A27A4F" opacity="0.35"/>
+    <path d="M40 30 L 150 30 L 40 112 Z" fill="url(#table)"/>
+  </g>
+
+  <rect width="1200" height="800" fill="transparent" filter="url(#grain)"/>
+</svg>

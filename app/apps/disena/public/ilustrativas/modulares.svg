@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="t">
+  <title id="t">Ilustración: vivienda modular con deck al atardecer (imagen ilustrativa)</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E4D8C6"/>
+      <stop offset="0.55" stop-color="#EFE6D8"/>
+      <stop offset="1" stop-color="#F4ECDF"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.78" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#F3DDB8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#F3DDB8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CFC2A6"/>
+      <stop offset="1" stop-color="#B9A988"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1D9AE"/>
+      <stop offset="1" stop-color="#D9AF74"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#262523"/>
+      <stop offset="1" stop-color="#1D1C1A"/>
+    </linearGradient>
+    <pattern id="clad" width="9" height="10" patternUnits="userSpaceOnUse">
+      <rect width="9" height="10" fill="#33312E"/>
+      <rect x="7.4" width="1.6" height="10" fill="#2A2926"/>
+    </pattern>
+    <pattern id="slats" width="14" height="10" patternUnits="userSpaceOnUse">
+      <rect width="14" height="10" fill="#9E7752"/>
+      <rect x="12.6" width="1.4" height="10" fill="#7E5C3D"/>
+    </pattern>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.07"/></feComponentTransfer>
+      <feComposite in2="SourceGraphic" operator="over"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <rect width="1200" height="900" fill="url(#sun)"/>
+
+  <!-- colinas lejanas -->
+  <path d="M0 470 C 160 430 300 440 430 455 S 720 420 880 440 S 1100 430 1200 445 V 520 H 0 Z" fill="#D8CBB3"/>
+  <path d="M0 492 C 200 470 380 480 560 488 S 900 470 1200 482 V 540 H 0 Z" fill="#CDBEA2"/>
+
+  <!-- suelo -->
+  <rect y="500" width="1200" height="400" fill="url(#ground)"/>
+  <path d="M520 900 C 600 760 640 690 700 640 L 760 640 C 730 700 720 790 760 900 Z" fill="#D9CCB2" opacity="0.75"/>
+
+  <!-- cipreses -->
+  <g fill="#9EA38B">
+    <path d="M118 520 C 100 430 112 330 132 280 C 152 330 162 430 146 520 Z"/>
+    <path d="M168 524 C 156 460 162 395 176 360 C 190 395 196 460 184 524 Z" fill="#8E947B"/>
+    <path d="M1102 520 C 1088 450 1096 370 1112 330 C 1128 370 1136 450 1122 520 Z" fill="#8E947B"/>
+  </g>
+  <rect x="129" y="515" width="4" height="14" fill="#6E6A5E"/>
+  <rect x="1110" y="515" width="4" height="12" fill="#6E6A5E"/>
+
+  <!-- sombra -->
+  <ellipse cx="640" cy="640" rx="470" ry="34" fill="#5C513F" opacity="0.28" filter="url(#soft)"/>
+
+  <!-- pilotes -->
+  <g fill="#B7AE9E">
+    <rect x="250" y="600" width="12" height="30"/><rect x="420" y="600" width="12" height="30"/>
+    <rect x="590" y="600" width="12" height="30"/><rect x="760" y="600" width="12" height="30"/>
+    <rect x="905" y="600" width="12" height="30"/><rect x="1032" y="594" width="10" height="26"/>
+  </g>
+
+  <!-- módulo: cara lateral -->
+  <path d="M930 408 L 1052 414 L 1052 594 L 930 606 Z" fill="url(#side)"/>
+  <path d="M960 452 L 1024 455 L 1024 520 L 960 522 Z" fill="url(#glass)" opacity="0.85"/>
+  <path d="M960 452 L 1024 455 L 1024 520 L 960 522 Z" fill="none" stroke="#A27A4F" stroke-width="5"/>
+
+  <!-- módulo: frente -->
+  <rect x="236" y="408" width="694" height="198" fill="url(#clad)"/>
+  <rect x="236" y="596" width="694" height="10" fill="#1F1E1C"/>
+  <!-- cubierta -->
+  <path d="M226 394 H 938 L 1060 401 V 414 L 938 410 H 226 Z" fill="#1E1D1B"/>
+
+  <!-- ventana -->
+  <rect x="300" y="468" width="92" height="74" fill="url(#glass)"/>
+  <rect x="300" y="468" width="92" height="74" fill="none" stroke="#A27A4F" stroke-width="7"/>
+  <!-- puerta -->
+  <rect x="522" y="458" width="62" height="140" fill="#E6C796"/>
+  <rect x="522" y="458" width="62" height="140" fill="none" stroke="#A27A4F" stroke-width="7"/>
+  <line x1="522" y1="505" x2="584" y2="505" stroke="#2A2926" stroke-width="3"/>
+  <line x1="522" y1="552" x2="584" y2="552" stroke="#2A2926" stroke-width="3"/>
+  <!-- ventanal -->
+  <rect x="650" y="452" width="226" height="146" fill="url(#glass)"/>
+  <rect x="650" y="452" width="226" height="146" fill="none" stroke="#A27A4F" stroke-width="8"/>
+  <line x1="763" y1="452" x2="763" y2="598" stroke="#2A2926" stroke-width="4"/>
+  <!-- interior sugerido -->
+  <rect x="676" y="540" width="70" height="26" rx="6" fill="#B99470" opacity="0.6"/>
+  <circle cx="820" cy="498" r="16" fill="#F7E8CC" opacity="0.7"/>
+  <!-- apliques -->
+  <rect x="487" y="430" width="8" height="16" fill="#151413"/><rect x="616" y="430" width="8" height="16" fill="#151413"/>
+
+  <!-- deck -->
+  <path d="M600 606 H 912 L 948 656 H 566 Z" fill="url(#slats)"/>
+  <path d="M566 656 H 948 V 666 H 566 Z" fill="#6E5036"/>
+  <path d="M700 666 H 800 L 806 682 H 694 Z" fill="#8A6745"/>
+  <path d="M694 682 H 806 V 690 H 694 Z" fill="#6E5036"/>
+
+  <!-- pastos -->
+  <g stroke="#8F8668" stroke-width="2" stroke-linecap="round" opacity="0.7">
+    <path d="M90 700 l 6 -28 M100 702 l 2 -34 M110 700 l -4 -26"/>
+    <path d="M1010 740 l 6 -30 M1020 742 l 2 -36 M1030 740 l -5 -26"/>
+    <path d="M330 760 l 4 -24 M338 760 l 1 -30 M346 760 l -4 -22"/>
+  </g>
+
+  <rect width="1200" height="900" fill="transparent" filter="url(#grain)"/>
+</svg>
