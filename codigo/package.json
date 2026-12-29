@@ -1,0 +1,35 @@
+{
+  "name": "trazofino-studio",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "TRAZOFINO STUDIO: configurador arquitectónico 3D (prototipo interno)",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@pmndrs/assets": "^1.7.0",
+    "preact": "^11.3.0",
+    "three": "^0.188.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p . && vite build",
+    "build:unico": "vite build --mode unico",
+    "preview": "vite preview",
+    "typecheck": "tsc -p .",
+    "test": "vitest run --dir pruebas/unidad",
+    "test:navegador": "node pruebas/navegador/correr.mjs"
+  }
+}

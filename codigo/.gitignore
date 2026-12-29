@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-unico/
+*.log
+.env
+.env.*
+resultados-tmp/
